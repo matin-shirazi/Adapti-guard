@@ -1,0 +1,12 @@
+# Repository default — live spend BLOCKED (override only for explicit authorized runs).
+schema_version: 2
+authorization_id: REPO-DEFAULT-BLOCKED
+approval_status: BLOCKED
+status: BLOCKED
+api_spend_permitted: false
+live_ready: false
+purpose: repository_default_no_live_spend
+budget_ceiling: 1.0
+currency: USD
+max_requests: 10
+allowed_condition_ids: []
