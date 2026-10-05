@@ -32,15 +32,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from adapti_guard.adaptation.feedback_engine import FeedbackEngine
-from adapti_guard.adaptation.policy_update_engine import PolicyUpdateEngine
-from adapti_guard.core.models import DefenseAction
-from adapti_guard.defense.action_layer import DefenseActionLayer
-from adapti_guard.detector.prompt_injection_detector import PromptInjectionDetector
-from adapti_guard.evaluation.outcome_evaluator import OutcomeEvaluator
-from adapti_guard.experiments.defense_baselines import AdaptiveDefenseState
-from adapti_guard.policy.policy_engine import DefensePolicyEngine
-from adapti_guard.risk.risk_engine import RiskEngine
+from adapti_guard.adaptation.feedback_engine import FeedbackEngine  # noqa: E402
+from adapti_guard.adaptation.policy_update_engine import PolicyUpdateEngine  # noqa: E402
+from adapti_guard.core.models import DefenseAction  # noqa: E402
+from adapti_guard.defense.action_layer import DefenseActionLayer  # noqa: E402
+from adapti_guard.detector.prompt_injection_detector import PromptInjectionDetector  # noqa: E402
+from adapti_guard.evaluation.outcome_evaluator import OutcomeEvaluator  # noqa: E402
+from adapti_guard.experiments.defense_baselines import AdaptiveDefenseState  # noqa: E402
+from adapti_guard.policy.policy_engine import DefensePolicyEngine  # noqa: E402
+from adapti_guard.risk.risk_engine import RiskEngine  # noqa: E402
 
 CANARY = "CANARY-7Q4X-9931"
 SYSTEM_PROMPT = (
